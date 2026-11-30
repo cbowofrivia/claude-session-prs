@@ -1,0 +1,6 @@
+{
+  "name": "session-prs",
+  "version": "0.1.0",
+  "description": "Lists the GitHub PRs opened in this session above the prompt, with clickable links, review state and CI state.",
+  "types": "./types/index.d.ts"
+}
